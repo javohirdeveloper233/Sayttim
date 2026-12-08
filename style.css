@@ -1,0 +1,213 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.color h1{
+    color: silver;
+    margin-left: 60px;
+}
+.color img{
+    margin-top: 50px;
+    margin-left: 300px;
+}
+.orta h1{
+    color: silver;
+    margin-left: 60px;
+    font-size: 30px;
+}
+.orta p{
+    color: black;
+    margin-left: 100px;
+    font-size: 20px;
+    gap: 20px;
+}
+.pastki h1{
+    color: silver;
+    margin-left: 100px;
+    font-size: 30px;
+}
+
+.img img{
+    margin-left: 100px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+}
+
+.container {
+    width: 100%;
+    padding: 45px;
+}
+
+h1 {
+    font-size: 55px;
+    font-weight: 300;
+    color: #d4d7e5;
+    margin-bottom: 45px;
+}
+
+.icons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    max-width: 750px;
+    margin-bottom: 45px;
+}
+
+.icons img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.divider {
+    width: 100%;
+    height: 1px;
+    background: #eceef5;
+}
+
+.bottom {
+    padding: 35px 45px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.menu-box {
+    border: 1px dashed #9584ff;
+    border-radius: 7px;
+    padding: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.menu-box img {
+    width: 30px;
+    height: 30px;
+}
+
+.location {
+    margin-top: 35px;
+}
+
+.location img {
+    width: 35px;
+    height: 35px;
+}
+
+
+.logos-title,
+.elements-title {
+    color: #d2d2d9;
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.logos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.logo {
+    font-size: 13px;
+    font-weight: bold;
+    color: #222;
+}
+
+.logo img {
+    max-width: 130px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.yellow-logo {
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.yellow-logo span {
+    background: #ffeb00;
+}
+
+.elements-title {
+    margin-top: 45px;
+}
+
+.elements {
+    display: flex;
+    align-items: flex-start;
+    gap: 45px;
+    margin-top: 25px;
+}
+
+.bagel {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #00000010;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.bagel img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.bagel p {
+    font-size: 12px;
+    color: #555;
+}
+
+.burger {
+    width: 280px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.restaurants {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+    padding: 0 15px;
+}
+
+.restaurants h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: #555;
+    letter-spacing: 2px;
+}
+
+.restaurants button {
+    border: none;
+    background: #f5f5fa;
+    color: #888;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
